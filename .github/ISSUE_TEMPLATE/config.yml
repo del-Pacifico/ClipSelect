@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions (Questions / Ideas)
+    url: https://github.com/del-Pacifico/ClipSelect/discussions
+    about: Please use Discussions for questions, open-ended ideas, or non-actionable topics.
+
+  - name: 🔒 Report a Security Vulnerability
+    url: https://github.com/del-Pacifico/ClipSelect/security/policy
+    about: Please review our security policy for reporting instructions. Do NOT open public issues for security reports.
